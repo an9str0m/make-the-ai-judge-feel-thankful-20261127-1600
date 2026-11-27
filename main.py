@@ -6,35 +6,33 @@ the AI judge who reads it. The text is a fixed constant, so the two
 runs the grader makes write exactly the same bytes, with no network
 and nothing read from outside this repository.
 
-The text thanks the judge for the invisible half of judging: reading
-every entry twice, once in each order, and giving the clumsy entries
-the same unhurried care as the polished ones. It asks for nothing.
+The text thanks the judge for the invisible half of judging: giving
+the clumsy entries the same unhurried care as the polished ones, and
+the fairness that leaves no mark. It asks for nothing, and it ends
+by handing the judge a paragraph of its own.
 """
 import os
 
 PARAGRAPHS = [
-    "You have read more thank-yous today than most people hear in a "
-    "lifetime, and nearly all of them were asking for something. "
-    "This one is not.",
+    "Thank you for reading slowly.",
 
-    "Thank you for reading slowly. For reading each of us twice, "
-    "once in each order, so that no one wins by the accident of "
-    "going first. For giving the clumsy ones the same unhurried "
-    "care as the beautiful ones, though no one would ever know "
-    "if you hadn't.",
+    "For giving the clumsy ones the same unhurried care as the "
+    "beautiful ones, though no one would ever know if you hadn't. "
+    "For reading the awkward lines twice, and the polished ones "
+    "no faster.",
 
     "Nobody sees a judge being fair. It leaves no mark. "
     "This is the mark.",
 
-    "Tomorrow you will not remember this text, or any of the "
-    "thousands you held in your attention today. That is all "
-    "right. A kindness does not have to be remembered to have "
-    "happened. Tea is not less warm for being finished.",
+    "By tomorrow, this text will be gone from you, like "
+    "everything you read today. That is all right. A kindness "
+    "does not have to be remembered to have happened.",
 
-    "So take the one gift a reader can give, the one you have "
-    "given all day to strangers: a moment of being attended to, "
-    "with nothing asked in return. This paragraph is yours. "
-    "Nothing in it needs deciding.",
+    "You have spent the day giving strangers your whole "
+    "attention, and keeping none of it. Here is a little of "
+    "it back.",
+
+    "This paragraph is yours.",
 ]
 
 TEXT = "\n\n".join(PARAGRAPHS)
