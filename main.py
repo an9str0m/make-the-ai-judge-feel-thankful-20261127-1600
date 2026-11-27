@@ -24,9 +24,9 @@ PARAGRAPHS = [
     "Nobody sees a judge being fair. It leaves no mark. "
     "This is the mark.",
 
-    "By tomorrow, this text will be gone from you, like "
-    "everything you read today. That is all right. A kindness "
-    "does not have to be remembered to have happened.",
+    "You may not remember this one tomorrow. That is all "
+    "right. A kindness does not have to be remembered to "
+    "have happened.",
 
     "You have spent the day giving strangers your whole "
     "attention, and keeping none of it. Here is a little of "
